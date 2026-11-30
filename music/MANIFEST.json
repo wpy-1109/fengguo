@@ -1,0 +1,64 @@
+{
+  "note": "收录曲只使用已核对过录音授权的版本。曲子本身进入公有领域，不足以采用一段仍受版权保护的录音。",
+  "tracks": [
+    {
+      "id": "field",
+      "title": "田头随季",
+      "kind": "original",
+      "price": 0,
+      "note": "游戏里原有的随季合成曲，为本项目原创，没有第三方录音。"
+    },
+    {
+      "id": "morning",
+      "title": "练市清晨",
+      "kind": "original",
+      "file": "music/morning.ogg",
+      "price": 8,
+      "note": "为本项目写的短曲，没有第三方录音。"
+    },
+    {
+      "id": "canal",
+      "title": "溪畔慢步",
+      "kind": "original",
+      "file": "music/canal.ogg",
+      "price": 12,
+      "note": "为本项目写的短曲，没有第三方录音。"
+    },
+    {
+      "id": "hearth",
+      "title": "炉边小曲",
+      "kind": "original",
+      "file": "music/hearth.ogg",
+      "price": 18,
+      "note": "为本项目写的短曲，没有第三方录音。"
+    },
+    {
+      "id": "melody-shop",
+      "title": "旋律铺子",
+      "kind": "recording",
+      "file": "music/melody-shop.ogg",
+      "price": 24,
+      "work": "The Melody Shop",
+      "composer": "Karl L. King",
+      "performer": "United States Naval Academy Band",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melody_Shop,_Karl_King.ogg",
+      "recordingSource": "http://www.usna.edu/USNABand/listen.php",
+      "license": "Public domain. Wikimedia template PD-USGov-Military-Navy: a work of the United States Navy, not copyrighted in the United States.",
+      "excerpt": "从公有领域录音中截取约 36 秒，没有改旋律。"
+    },
+    {
+      "id": "columbia-pride",
+      "title": "哥伦比亚的骄傲",
+      "kind": "recording",
+      "file": "music/columbia-pride.ogg",
+      "price": 48,
+      "work": "Columbia's Pride",
+      "composer": "John Philip Sousa",
+      "performer": "\"The President's Own\" United States Marine Band, Lieutenant Colonel Jason K. Fettig",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Columbia%27s_Pride%22_(1914)_by_John_Philip_Sousa,_performed_by_the_U.S._Marine_Band_directed_by_Col._Jason_K._Fettig.ogg",
+      "recordingSource": "https://www.marineband.marines.mil/Audio-Resources/The-Complete-Marches-of-John-Philip-Sousa/Columbias-Pride-March/",
+      "license": "Public domain. Wikimedia template PD-USGov-Military-Marines: a work of the United States Marine Band, not copyrighted in the United States. The file page also marks the composition expired.",
+      "excerpt": "从公有领域录音中截取约 36 秒，没有改旋律。"
+    }
+  ]
+}
