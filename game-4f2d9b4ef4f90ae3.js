@@ -4254,7 +4254,7 @@ function spawnCritters(scene){
     list.push({kind:"bird",root,body,head,wings,perches,i:0,t:0,wait:seed<.5?.05:1.6+seed,phase:seed,state:"perch",dur:1.6});
   }
   bird([{x:-4.15,y:2.28,z:-12.05},{x:.35,y:2.5,z:-13.6},{x:3.55,y:2.32,z:-12.25}],{body:6980756,chest:16382425,wing:3952992,beak:14711218},.2);
-  bird([{x:-7.55,y:1.12,z:1.35},{x:-5.15,y:1.45,z:-.15},{x:-8.05,y:1.65,z:-1.35}],{body:6980756,chest:16382425,wing:3952992,beak:14711218},1.6);
+  bird([{x:-7.55,y:2.45,z:1.35},{x:-5.15,y:2.55,z:-.15},{x:-8.05,y:2.65,z:-1.35}],{body:6980756,chest:16382425,wing:3952992,beak:14711218},1.6);
   bird([{x:-9.35,y:.95,z:-6.4},{x:-8.15,y:1.45,z:-4.7},{x:-10.15,y:.62,z:-8.05}],{body:12876554,chest:16775388,wing:5674892,beak:14711218},2.5);
   function flutter(x,z,col,seed){
     let root=new Gt;scene.add(root);
